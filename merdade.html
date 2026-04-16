@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLT</title>
+    <script defer src="o.js"></script>
+</head>
+<body>
+
+    <form action="/enviar" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="foda" name="nome" placeholder="Nome do novo escravo" required>
+        <br><br>
+
+        <label for="data_nascimento">Data de Nascimento:</label>
+        <input type="date" id="dn" name="data_nascimento" required>
+        <br><br>
+
+        <label for="profissao">Tipo da Profissão:</label>
+        <select name="profissao_tipo" id="profi" required>
+            <option value="" selected disabled hidden>Escolha sua Escravidão</option>
+            <option value="Campo">Campo</option>
+            <option value="Limpeza">Limpeza</option>
+            <option value="Programar">Programar</option>
+            <option value="madeira">madeira</option>
+            <option value="Corrida">Corrida</option>
+            <option value="Ferreiro">Ferreiro</option>
+        </select>
+        <br><br>
+
+        <label for="profissao_especifica">Profissão Específica:</label>
+        <input type="text" id="pe" name="profissao_especifica" placeholder="Limpar privada" required>
+        <br><br>
+
+        <label for="foto">Anexe uma foto sua:</label><br> 
+        <input type="file" name="foto" id="foto" accept="image/*" required>
+        <br><br>
+
+        <button type="button" id="validar">Validar</button>
+    </form>
+
+    <hr>
+
+    <section id="pedras">
+        <h1 id="rn">Nome</h1>
+        <h3 id="rd">Data de Nascimento</h3>
+        <h3 id="rp">Profissão</h3>
+        <img id="rf" width="150">
+    </section>
+
+</body>
+</html>
